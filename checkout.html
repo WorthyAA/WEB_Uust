@@ -1,152 +1,95 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Подтверждение приёма — платформа записи к врачам «МедЗапись»</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Подтверждение приёма — платформа записи к врачам «МедЗапись»</title>
+<link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <header>
-    <p><strong>МедЗапись</strong> — платформа записи к врачам</p>
-    <nav aria-label="Основная навигация">
-      <ul>
-        <li><a href="index.html">Главная</a></li>
-        <li><a href="catalog.html">Каталог врачей</a></li>
-        <li><a href="detail.html">Детальная страница врача</a></li>
-        <li><a href="collection.html">История посещений</a></li>
-        <li><a href="checkout.html">Запись на приём</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <h1>Подтверждение приёма</h1>
-
-    <section>
-      <h2>Форма записи к врачу</h2>
-
-      <form action="#" method="post">
-        <fieldset>
-          <legend>Данные пациента</legend>
-
-          <p>
-            <label for="fio">ФИО пациента</label><br>
-            <input type="text"
-                   id="fio"
-                   name="fio"
-                   required
-                   minlength="5"
-                   maxlength="150"
-                   autocomplete="name">
-          </p>
-
-          <p>
-            <label for="oms">Номер полиса ОМС</label><br>
-            <input type="text"
-                   id="oms"
-                   name="oms"
-                   required
-                   pattern="[0-9]{16}"
-                   minlength="16"
-                   maxlength="16"
-                   inputmode="numeric"
-                   title="Введите 16 цифр без пробелов"
-                   placeholder="0000000000000000">
-          </p>
-
-          <p>
-            <label for="email">Электронная почта</label><br>
-            <input type="email"
-                   id="email"
-                   name="email"
-                   required
-                   maxlength="100"
-                   autocomplete="email"
-                   placeholder="patient@example.com">
-          </p>
-
-          <p>
-            <label for="phone">Контактный телефон</label><br>
-            <input type="tel"
-                   id="phone"
-                   name="phone"
-                   required
-                   pattern="\+7[0-9]{10}"
-                   title="Формат: +7 и 10 цифр без пробелов"
-                   placeholder="+79991234567"
-                   autocomplete="tel">
-          </p>
-        </fieldset>
-
-        <fieldset>
-          <legend>Параметры приёма</legend>
-
-          <p>
-            <label for="appointment-date">Дата приёма</label><br>
-            <input type="date"
-                   id="appointment-date"
-                   name="appointment_date"
-                   required>
-          </p>
-
-          <p>
-            <label for="appointment-time">Время приёма</label><br>
-            <input type="time"
-                   id="appointment-time"
-                   name="appointment_time"
-                   required>
-          </p>
-
-          <p>
-            <label for="branch">Филиал клиники</label><br>
-            <select id="branch" name="branch" required>
-              <option value="">— выберите филиал —</option>
-              <option value="central">Центральный филиал, ул. Медицинская, 10</option>
-              <option value="north">Северный филиал, пр. Здоровья, 25</option>
-              <option value="south">Южный филиал, ул. Лечебная, 3</option>
-            </select>
-          </p>
-
-          <p>
-            <label for="comment">Комментарий для врача</label><br>
-            <textarea id="comment"
-                      name="comment"
-                      rows="4"
-                      cols="60"
-                      maxlength="500"
-                      placeholder="Например: нужен повторный приём после обследования"></textarea>
-          </p>
-        </fieldset>
-
-        <fieldset>
-          <legend>Согласие</legend>
-
-          <p>
-            <input type="checkbox"
-                   id="consent"
-                   name="consent"
-                   required>
-            <label for="consent">
-              Я даю согласие на обработку персональных данных
-            </label>
-          </p>
-        </fieldset>
-
-        <p>
-          <button type="submit" name="confirm" value="yes">
-            Подтвердить запись
-          </button>
+<body class="page">
+<header class="site-header">
+  <p class="site-header__brand">МедЗапись — платформа записи к врачам</p>
+  <nav class="main-nav" aria-label="Основная навигация">
+    <ul class="main-nav__list">
+      <li class="main-nav__item"><a class="main-nav__link" href="index.html">Главная</a></li>
+      <li class="main-nav__item"><a class="main-nav__link" href="catalog.html">Каталог врачей</a></li>
+      <li class="main-nav__item"><a class="main-nav__link" href="detail.html">Врач</a></li>
+      <li class="main-nav__item"><a class="main-nav__link" href="collection.html">История посещений</a></li>
+      <li class="main-nav__item"><a class="main-nav__link main-nav__link_current" href="checkout.html">Запись на приём</a></li>
+    </ul>
+  </nav>
+</header>
+<main class="page__main">
+  <section class="booking page__block">
+    <h1 class="booking__title">Подтверждение приёма</h1>
+    <article class="hint-card booking__hint">
+      <h2 class="hint-card__title">Памятка по заполнению</h2>
+      <p class="hint-card__text">Все обязательные поля должны быть заполнены. Номер полиса ОМС вводится в виде 16 цифр без пробелов, телефон — в формате +7 и 10 цифр без пробелов.</p>
+    </article>
+    <form class="booking-form" action="#" method="post">
+      <fieldset class="booking-form__group">
+        <legend class="booking-form__legend">Данные пациента</legend>
+        <p class="booking-form__field">
+          <label class="booking-form__label" for="fio">ФИО пациента</label>
+          <input class="booking-form__input" type="text" id="fio" name="fio" required minlength="5" maxlength="150" autocomplete="name">
         </p>
-      </form>
-    </section>
-  </main>
-
-  <footer>
-    <address>
-      Телефон: <a href="tel:+79279662755">+7 (927) 966-27-55</a><br>
-      Электронная почта: <a href="mailto:adr254@medzapis.example">adr254@medzapis.example</a>
-    </address>
-    <p><small>© 2026 «МедЗапись». Учебный прототип.</small></p>
-  </footer>
+        <p class="booking-form__field">
+          <label class="booking-form__label" for="oms">Номер полиса ОМС</label>
+          <input class="booking-form__input" type="text" id="oms" name="oms" required pattern="[0-9]{16}" minlength="16" maxlength="16" inputmode="numeric" title="Введите 16 цифр без пробелов" placeholder="0000000000000000">
+        </p>
+        <p class="booking-form__field">
+          <label class="booking-form__label" for="email">Электронная почта</label>
+          <input class="booking-form__input" type="email" id="email" name="email" required maxlength="100" autocomplete="email" placeholder="patient@example.com">
+        </p>
+        <p class="booking-form__field">
+          <label class="booking-form__label" for="phone">Контактный телефон</label>
+          <input class="booking-form__input" type="tel" id="phone" name="phone" required pattern="\+7[0-9]{10}" title="Формат: +7 и 10 цифр без пробелов" placeholder="+79991234567" autocomplete="tel">
+        </p>
+      </fieldset>
+      <fieldset class="booking-form__group">
+        <legend class="booking-form__legend">Параметры приёма</legend>
+        <p class="booking-form__field">
+          <label class="booking-form__label" for="appointment-date">Дата приёма</label>
+          <input class="booking-form__input" type="date" id="appointment-date" name="appointment_date" required>
+        </p>
+        <p class="booking-form__field">
+          <label class="booking-form__label" for="appointment-time">Время приёма</label>
+          <input class="booking-form__input" type="time" id="appointment-time" name="appointment_time" required>
+        </p>
+        <p class="booking-form__field">
+          <label class="booking-form__label" for="branch">Филиал клиники</label>
+          <select class="booking-form__select" id="branch" name="branch" required>
+            <option value="">— выберите филиал —</option>
+            <option value="central">Центральный филиал, ул. Медицинская, 10</option>
+            <option value="north">Северный филиал, пр. Здоровья, 25</option>
+            <option value="south">Южный филиал, ул. Лечебная, 3</option>
+          </select>
+        </p>
+        <p class="booking-form__field">
+          <label class="booking-form__label" for="comment">Комментарий для врача</label>
+          <textarea class="booking-form__textarea" id="comment" name="comment" rows="4" maxlength="500" placeholder="Например: нужен повторный приём после обследования"></textarea>
+        </p>
+      </fieldset>
+      <fieldset class="booking-form__group">
+        <legend class="booking-form__legend">Согласие</legend>
+        <p class="booking-form__field booking-form__field_inline">
+          <input class="booking-form__checkbox" type="checkbox" id="consent" name="consent" required>
+          <label class="booking-form__label booking-form__label_inline" for="consent">Я даю согласие на обработку персональных данных</label>
+        </p>
+      </fieldset>
+      <p class="booking-form__actions">
+        <button class="booking-form__submit button button_primary" type="submit" name="confirm" value="yes">Подтвердить запись</button>
+      </p>
+    </form>
+  </section>
+  <aside class="info-aside page__block">
+    <h2 class="info-aside__title">Что подготовить</h2>
+    <p class="info-aside__text">Перед приёмом подготовьте документ, удостоверяющий личность, и полис ОМС. Если приём повторный, возьмите предыдущие назначения.</p>
+  </aside>
+</main>
+<footer class="site-footer">
+  <address class="site-footer__contacts">Телефон: <a class="site-footer__link" href="tel:+79279662755">+7 (927) 966-27-55</a><br>Электронная почта: <a class="site-footer__link" href="mailto:adr254@medzapis.example">adr254@medzapis.example</a></address>
+  <p class="site-footer__note">© 2026 «МедЗапись». Учебный прототип.</p>
+</footer>
 </body>
 </html>

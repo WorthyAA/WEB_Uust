@@ -1,0 +1,683 @@
+@use "variables" as *;
+
+@mixin section-title {
+  font-size: 24px;
+  line-height: 1.3;
+  font-weight: 700;
+  margin: 0 0 $space-m;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+li,
+figure,
+table,
+fieldset,
+address,
+dl,
+dt,
+dd {
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.page {
+  font-family: $font-base;
+  font-size: 16px;
+  line-height: 1.6;
+  color: $color-text;
+  background-color: $color-bg;
+
+  &__main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: $space-l $space-m $space-xl;
+  }
+
+  &__block {
+    margin: 0 0 $space-l;
+  }
+
+  &__main > &__block:last-child {
+    margin-bottom: 0;
+  }
+
+  &__sticky {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    margin: 0 0 $space-l;
+  }
+}
+
+.site-header {
+  background-color: $color-surface;
+  border-bottom: 1px solid $color-border;
+  padding: $space-m $space-l;
+
+  &__brand {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 $space-s;
+  }
+}
+
+.main-nav {
+  &__list {
+    list-style: none;
+  }
+
+  &__item {
+    display: inline-block;
+    margin: 0 $space-xs $space-xs 0;
+  }
+
+  &__link {
+    display: inline-block;
+    padding: $space-xs $space-s;
+    border-radius: 6px;
+    color: $color-primary;
+    text-decoration: none;
+    transition: background-color $transition-base, color $transition-base;
+
+    &:hover {
+      background-color: $color-accent;
+      color: $color-primary-dark;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-primary;
+      outline-offset: 2px;
+    }
+
+    &_current {
+      background-color: $color-accent;
+      color: $color-text;
+      font-weight: 600;
+    }
+  }
+}
+
+.site-footer {
+  background-color: $color-dark;
+  color: $color-on-dark;
+  padding: $space-l;
+
+  &__contacts {
+    font-style: normal;
+    margin: 0 0 $space-s;
+  }
+
+  &__link {
+    color: $color-link-on-dark;
+    transition: color $transition-base;
+
+    &:hover {
+      color: $color-surface;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-link-on-dark;
+      outline-offset: 2px;
+    }
+  }
+
+  &__note {
+    font-size: 14px;
+    color: $color-on-dark-muted;
+  }
+}
+
+.hero {
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-m;
+  box-shadow: $shadow-card;
+  padding: $space-xl;
+
+  &__title {
+    font-size: 32px;
+    line-height: 1.25;
+    margin: 0 0 $space-m;
+  }
+
+  &__text {
+    font-size: 18px;
+    color: $color-muted;
+  }
+}
+
+.about {
+  &__title {
+    @include section-title;
+  }
+
+  &__card {
+    margin: 0 0 $space-m;
+  }
+}
+
+.about-card {
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+  border-left: 4px solid $color-primary;
+  border-radius: $radius-m;
+  padding: $space-m $space-l;
+
+  &__title {
+    font-size: 18px;
+    margin: 0 0 $space-xs;
+  }
+
+  &__text {
+    color: $color-muted;
+  }
+}
+
+.steps {
+  &__title {
+    @include section-title;
+  }
+
+  &__list {
+    padding-left: $space-l;
+  }
+
+  &__item {
+    margin: 0 0 $space-xs;
+  }
+}
+
+.info-aside {
+  background-color: $color-accent;
+  border: 1px solid $color-border;
+  border-radius: $radius-m;
+  padding: $space-m $space-l;
+
+  &__title {
+    font-size: 18px;
+    margin: 0 0 $space-xs;
+  }
+
+  &__text {
+    margin: 0 0 $space-xs;
+  }
+
+  &__link {
+    color: $color-primary;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color $transition-base;
+
+    &:hover {
+      color: $color-primary-dark;
+      text-decoration: underline;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-primary;
+      outline-offset: 2px;
+    }
+  }
+}
+
+.catalog {
+  &__title {
+    @include section-title;
+    font-size: 32px;
+  }
+
+  &__group {
+    margin: 0 0 $space-l;
+  }
+}
+
+.spec-section {
+  &__title {
+    @include section-title;
+  }
+
+  &__card {
+    position: relative;
+    margin: 0 0 $space-m;
+  }
+}
+
+.doctor-card {
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-m;
+  box-shadow: $shadow-card;
+  padding: $space-l;
+  transition: transform $transition-base, box-shadow $transition-base;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: $shadow-card-hover;
+  }
+
+  &__badge {
+    position: absolute;
+    top: $space-m;
+    right: $space-m;
+    padding: $space-xs $space-s;
+    border-radius: 999px;
+    color: $color-surface;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+
+    &_category {
+      background-color: $color-badge-category;
+    }
+
+    &_academic {
+      background-color: $color-badge-academic;
+    }
+  }
+
+  &__title {
+    font-size: 20px;
+    margin: 0 0 $space-xs;
+    padding-right: 160px;
+  }
+
+  &__text {
+    color: $color-muted;
+    margin: 0 0 $space-s;
+  }
+
+  &__link {
+    color: $color-primary;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color $transition-base;
+
+    &:hover {
+      color: $color-primary-dark;
+      text-decoration: underline;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-primary;
+      outline-offset: 2px;
+    }
+  }
+}
+
+.doctor-profile {
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-m;
+  box-shadow: $shadow-card;
+  padding: $space-xl;
+
+  &__name {
+    font-size: 32px;
+    line-height: 1.25;
+    margin: 0 0 $space-m;
+  }
+
+  &__figure {
+    margin: 0 0 $space-l;
+  }
+
+  &__photo {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: $radius-m;
+    border: 1px solid $color-border;
+  }
+
+  &__caption {
+    font-size: 14px;
+    color: $color-muted;
+    margin: $space-s 0 0;
+  }
+
+  &__block {
+    margin: 0 0 $space-l;
+  }
+}
+
+.profile-section {
+  &__title {
+    @include section-title;
+  }
+
+  &__text {
+    color: $color-muted;
+  }
+
+  &__term {
+    font-weight: 600;
+    margin: 0 0 $space-xs;
+  }
+
+  &__value {
+    color: $color-muted;
+    margin: 0 0 $space-s $space-m;
+  }
+
+  &__list {
+    padding-left: $space-l;
+  }
+
+  &__item {
+    margin: 0 0 $space-xs;
+  }
+}
+
+.schedule-nav {
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-m;
+  box-shadow: $shadow-card;
+  padding: $space-s $space-m;
+
+  &__list {
+    list-style: none;
+  }
+
+  &__item {
+    display: inline-block;
+    margin: 0 $space-xs $space-xs 0;
+  }
+
+  &__link {
+    display: inline-block;
+    padding: $space-xs $space-m;
+    border: 1px solid $color-border;
+    border-radius: 999px;
+    color: $color-text;
+    text-decoration: none;
+    transition: background-color $transition-base, color $transition-base, border-color $transition-base;
+
+    &:hover {
+      background-color: $color-accent;
+      border-color: $color-primary;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-primary;
+      outline-offset: 2px;
+    }
+
+    &_current {
+      background-color: $color-primary;
+      border-color: $color-primary;
+      color: $color-surface;
+      font-weight: 600;
+    }
+  }
+}
+
+.slots-day {
+  &__title {
+    @include section-title;
+    font-size: 20px;
+  }
+
+  &__list {
+    list-style: none;
+  }
+
+  &__slot {
+    display: inline-block;
+    padding: $space-xs $space-m;
+    margin: 0 $space-s $space-s 0;
+    border: 1px solid $color-border;
+    border-radius: 6px;
+    background-color: $color-surface;
+    transition: background-color $transition-base, border-color $transition-base;
+
+    &:hover {
+      background-color: $color-accent;
+      border-color: $color-primary;
+    }
+
+    &_taken {
+      background-color: $color-bg;
+      color: $color-muted;
+      text-decoration: line-through;
+
+      &:hover {
+        background-color: $color-bg;
+        border-color: $color-border;
+      }
+    }
+  }
+}
+
+.visits {
+  &__title {
+    @include section-title;
+    font-size: 32px;
+  }
+
+  &__intro {
+    margin: 0 0 $space-l;
+  }
+
+  &__table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+}
+
+.intro-card {
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-m;
+  padding: $space-m $space-l;
+
+  &__title {
+    font-size: 18px;
+    margin: 0 0 $space-xs;
+  }
+
+  &__text {
+    color: $color-muted;
+  }
+}
+
+.visit-table {
+  background-color: $color-surface;
+
+  &__caption {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 $space-m;
+  }
+
+  &__head,
+  &__cell,
+  &__group,
+  &__total-label,
+  &__total-value {
+    border: 1px solid $color-border;
+    padding: $space-s $space-m;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  &__head {
+    background-color: $color-accent;
+    font-weight: 700;
+  }
+
+  &__group {
+    font-weight: 600;
+    text-align: center;
+  }
+
+  &__total-label {
+    background-color: $color-accent;
+    font-weight: 700;
+    text-align: right;
+  }
+
+  &__total-value {
+    font-weight: 700;
+  }
+}
+
+.booking {
+  &__title {
+    @include section-title;
+    font-size: 32px;
+  }
+
+  &__hint {
+    margin: 0 0 $space-l;
+  }
+}
+
+.hint-card {
+  background-color: $color-accent;
+  border-left: 4px solid $color-primary;
+  border-radius: $radius-m;
+  padding: $space-m $space-l;
+
+  &__title {
+    font-size: 18px;
+    margin: 0 0 $space-xs;
+  }
+
+  &__text {
+    color: $color-muted;
+  }
+}
+
+.booking-form {
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-m;
+  box-shadow: $shadow-card;
+  padding: $space-l;
+
+  &__group {
+    border: 1px solid $color-border;
+    border-radius: $radius-m;
+    padding: $space-m $space-l;
+    margin: 0 0 $space-l;
+  }
+
+  &__legend {
+    font-weight: 700;
+    padding: 0 $space-s;
+  }
+
+  &__field {
+    margin: 0 0 $space-m;
+
+    &_inline {
+      margin: 0;
+    }
+  }
+
+  &__label {
+    display: block;
+    font-weight: 500;
+    margin: 0 0 $space-xs;
+
+    &_inline {
+      display: inline;
+      font-weight: 400;
+      margin: 0;
+    }
+  }
+
+  &__input,
+  &__select,
+  &__textarea {
+    width: 100%;
+    padding: $space-s $space-m;
+    border: 1px solid $color-border;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+    color: $color-text;
+    background-color: $color-surface;
+    transition: border-color $transition-base, box-shadow $transition-base;
+
+    &:hover {
+      border-color: $color-primary;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-primary;
+      outline-offset: 1px;
+    }
+  }
+
+  &__textarea {
+    resize: vertical;
+    min-height: 96px;
+  }
+
+  &__checkbox {
+    width: 18px;
+    height: 18px;
+    margin: 0 $space-s 0 0;
+    vertical-align: middle;
+    accent-color: $color-primary;
+  }
+
+  &__submit {
+    margin: 0;
+  }
+}
+
+.button {
+  display: inline-block;
+  padding: $space-s $space-xl;
+  border: none;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color $transition-base, transform $transition-base;
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-text;
+    outline-offset: 2px;
+  }
+
+  &_primary {
+    background-color: $color-primary;
+    color: $color-surface;
+
+    &:hover {
+      background-color: $color-primary-dark;
+    }
+  }
+}

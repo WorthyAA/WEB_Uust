@@ -1,91 +1,126 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Талипов Айдар Альфредович — платформа записи к врачам «МедЗапись»</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Иванов Иван Иванович — платформа записи к врачам «МедЗапись»</title>
+<link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <header>
-    <p><strong>МедЗапись</strong> — платформа записи к врачам</p>
-    <nav aria-label="Основная навигация">
-      <ul>
-        <li><a href="index.html">Главная</a></li>
-        <li><a href="catalog.html">Каталог врачей</a></li>
-        <li><a href="detail.html">Детальная страница врача</a></li>
-        <li><a href="collection.html">История посещений</a></li>
-        <li><a href="checkout.html">Запись на приём</a></li>
+<body class="page">
+<header class="site-header">
+  <p class="site-header__brand">МедЗапись — платформа записи к врачам</p>
+  <nav class="main-nav" aria-label="Основная навигация">
+    <ul class="main-nav__list">
+      <li class="main-nav__item"><a class="main-nav__link" href="index.html">Главная</a></li>
+      <li class="main-nav__item"><a class="main-nav__link" href="catalog.html">Каталог врачей</a></li>
+      <li class="main-nav__item"><a class="main-nav__link main-nav__link_current" href="detail.html">Врач</a></li>
+      <li class="main-nav__item"><a class="main-nav__link" href="collection.html">История посещений</a></li>
+      <li class="main-nav__item"><a class="main-nav__link" href="checkout.html">Запись на приём</a></li>
+    </ul>
+  </nav>
+</header>
+<main class="page__main">
+  <article class="doctor-profile page__block">
+    <h1 class="doctor-profile__name">Иванов Иван Иванович</h1>
+    <figure class="doctor-profile__figure">
+      <img class="doctor-profile__photo" src="images/doctor-ivanov.jpg" alt="Схематичное изображение врача-терапевта Иванова Ивана Ивановича">
+      <figcaption class="doctor-profile__caption">Иванов Иван Иванович, врач-терапевт</figcaption>
+    </figure>
+    <section class="profile-section doctor-profile__block">
+      <h2 class="profile-section__title">О специалисте</h2>
+      <p class="profile-section__text">Врач-терапевт высшей категории. Проводит первичный приём пациентов, собирает анамнез, назначает диагностические процедуры и формирует план лечения при заболеваниях общего профиля.</p>
+    </section>
+    <section class="profile-section doctor-profile__block">
+      <h2 class="profile-section__title">Характеристики специалиста</h2>
+      <dl class="profile-section__defs">
+        <dt class="profile-section__term">Специализация</dt>
+        <dd class="profile-section__value">Терапевт</dd>
+        <dt class="profile-section__term">Стаж работы</dt>
+        <dd class="profile-section__value">15 лет</dd>
+        <dt class="profile-section__term">Категория</dt>
+        <dd class="profile-section__value">Высшая квалификационная категория</dd>
+        <dt class="profile-section__term">Филиал приёма</dt>
+        <dd class="profile-section__value">Центральный филиал, ул. Медицинская, 10</dd>
+      </dl>
+    </section>
+    <section class="profile-section doctor-profile__block">
+      <h2 class="profile-section__title">Приём ведётся по направлениям</h2>
+      <ul class="profile-section__list">
+        <li class="profile-section__item">Первичная консультация пациента.</li>
+        <li class="profile-section__item">Оценка результатов обследований.</li>
+        <li class="profile-section__item">Направление к профильным специалистам.</li>
+        <li class="profile-section__item">Контроль назначенного лечения.</li>
       </ul>
-    </nav>
-  </header>
-
-  <main>
-    <article>
-      <h1>Талипов Айдар Альфредович</h1>
-
-      <figure>
-        <img src="images/doctor.jpg"
-             alt="Портрет врача-терапевта Талипова Айдара Альфредовича">
-        <figcaption>Талипов Айдар Альфредович, врач-терапевт</figcaption>
-      </figure>
-
-      <section>
-        <h2>О специалисте</h2>
-        <p>
-          Талипов Айдар Альфредович — врач-терапевт высшей категории.
-          Проводит первичный приём пациентов, собирает анамнез, назначает
-          диагностические процедуры и формирует план лечения при заболеваниях
-          общего профиля.
-        </p>
-      </section>
-
-      <section>
-        <h2>Характеристики специалиста</h2>
-        <dl>
-          <dt>Специализация</dt>
-          <dd>Терапевт</dd>
-
-          <dt>Стаж работы</dt>
-          <dd>15 лет</dd>
-
-          <dt>Категория</dt>
-          <dd>Высшая квалификационная категория</dd>
-
-          <dt>Филиал приёма</dt>
-          <dd>Центральный филиал, ул. Медицинская, 10</dd>
-
-          <dt>Ближайшая доступная запись</dt>
-          <dd>10 ноября 2026 года</dd>
-        </dl>
-      </section>
-
-      <section>
-        <h2>Приём ведётся по направлениям</h2>
-        <ul>
-          <li>Первичная консультация пациента.</li>
-          <li>Оценка результатов обследований.</li>
-          <li>Направление к профильным специалистам.</li>
-          <li>Контроль назначенного лечения.</li>
-        </ul>
-      </section>
-    </article>
-
-    <aside>
-      <h2>Организационная информация</h2>
-      <p>
-        Для записи на приём необходимо заполнить форму подтверждения
-        и указать данные пациента.
-      </p>
-      <p><a href="checkout.html">Перейти к подтверждению приёма</a></p>
-    </aside>
-  </main>
-
-  <footer>
-    <address>
-      Телефон: <a href="tel:+79279662755">+7 (927) 966-27-55</a><br>
-      Электронная почта: <a href="mailto:adr254@medzapis.example">adr254@medzapis.example</a>
-    </address>
-    <p><small>© 2026 «МедЗапись». Учебный прототип.</small></p>
-  </footer>
+    </section>
+  </article>
+  <section class="schedule-nav page__sticky" aria-label="Дни записи">
+    <ul class="schedule-nav__list">
+      <li class="schedule-nav__item"><a class="schedule-nav__link schedule-nav__link_current" href="#day-mon">Пн 23.11</a></li>
+      <li class="schedule-nav__item"><a class="schedule-nav__link" href="#day-tue">Вт 24.11</a></li>
+      <li class="schedule-nav__item"><a class="schedule-nav__link" href="#day-wed">Ср 25.11</a></li>
+      <li class="schedule-nav__item"><a class="schedule-nav__link" href="#day-thu">Чт 26.11</a></li>
+      <li class="schedule-nav__item"><a class="schedule-nav__link" href="#day-fri">Пт 27.11</a></li>
+    </ul>
+  </section>
+  <section class="slots-day page__block" id="day-mon">
+    <h2 class="slots-day__title">Понедельник, 23 ноября</h2>
+    <ul class="slots-day__list">
+      <li class="slots-day__slot">09:00</li>
+      <li class="slots-day__slot">10:30</li>
+      <li class="slots-day__slot slots-day__slot_taken">12:00</li>
+      <li class="slots-day__slot">14:00</li>
+      <li class="slots-day__slot">15:30</li>
+    </ul>
+  </section>
+  <section class="slots-day page__block" id="day-tue">
+    <h2 class="slots-day__title">Вторник, 24 ноября</h2>
+    <ul class="slots-day__list">
+      <li class="slots-day__slot">08:30</li>
+      <li class="slots-day__slot slots-day__slot_taken">10:00</li>
+      <li class="slots-day__slot">11:30</li>
+      <li class="slots-day__slot">13:00</li>
+      <li class="slots-day__slot">16:00</li>
+    </ul>
+  </section>
+  <section class="slots-day page__block" id="day-wed">
+    <h2 class="slots-day__title">Среда, 25 ноября</h2>
+    <ul class="slots-day__list">
+      <li class="slots-day__slot">09:30</li>
+      <li class="slots-day__slot">11:00</li>
+      <li class="slots-day__slot slots-day__slot_taken">12:30</li>
+      <li class="slots-day__slot slots-day__slot_taken">14:30</li>
+      <li class="slots-day__slot">17:00</li>
+    </ul>
+  </section>
+  <section class="slots-day page__block" id="day-thu">
+    <h2 class="slots-day__title">Четверг, 26 ноября</h2>
+    <ul class="slots-day__list">
+      <li class="slots-day__slot">08:00</li>
+      <li class="slots-day__slot">09:00</li>
+      <li class="slots-day__slot">10:00</li>
+      <li class="slots-day__slot">15:00</li>
+      <li class="slots-day__slot">16:30</li>
+    </ul>
+  </section>
+  <section class="slots-day page__block" id="day-fri">
+    <h2 class="slots-day__title">Пятница, 27 ноября</h2>
+    <ul class="slots-day__list">
+      <li class="slots-day__slot">09:00</li>
+      <li class="slots-day__slot slots-day__slot_taken">10:30</li>
+      <li class="slots-day__slot">12:00</li>
+      <li class="slots-day__slot">13:30</li>
+      <li class="slots-day__slot">15:00</li>
+    </ul>
+  </section>
+  <aside class="info-aside page__block">
+    <h2 class="info-aside__title">Организационная информация</h2>
+    <p class="info-aside__text">Для записи на приём необходимо заполнить форму подтверждения и указать данные пациента.</p>
+    <p class="info-aside__text"><a class="info-aside__link" href="checkout.html">Перейти к подтверждению приёма</a></p>
+  </aside>
+</main>
+<footer class="site-footer">
+  <address class="site-footer__contacts">Телефон: <a class="site-footer__link" href="tel:+79279662755">+7 (927) 966-27-55</a><br>Электронная почта: <a class="site-footer__link" href="mailto:adr254@medzapis.example">adr254@medzapis.example</a></address>
+  <p class="site-footer__note">© 2026 «МедЗапись». Учебный прототип.</p>
+</footer>
 </body>
 </html>
