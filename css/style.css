@@ -297,17 +297,20 @@ img {
 
 .catalog {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 16px;
 }
 .catalog__title {
-  grid-column: 1/-1;
   font-size: 24px;
   line-height: 1.3;
   font-weight: 700;
   margin: 0 0 16px;
   margin: 0;
   font-size: 28px;
+}
+.catalog__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
 }
 .catalog__card {
   position: relative;

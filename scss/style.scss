@@ -333,14 +333,18 @@ img {
 
 .catalog {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: $space-m;
 
   &__title {
-    grid-column: 1 / -1;
     @include section-title;
     margin: 0;
     font-size: 28px;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: $space-m;
   }
 
   &__card {
