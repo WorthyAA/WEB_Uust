@@ -7,12 +7,17 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="page">
-<header class="site-header">
-  <p class="site-header__brand">МедЗапись — платформа записи к врачам</p>
+<header class="page__header site-header">
+  <div class="site-header__identity">
+    <a class="site-header__logo" href="index.html" aria-label="На главную страницу МедЗапись">
+      <img src="images/logo.jpg" alt="" width="48" height="48">
+    </a>
+    <p class="site-header__brand">МедЗапись — платформа записи к врачам</p>
+  </div>
   <nav class="main-nav" aria-label="Основная навигация">
     <ul class="main-nav__list">
       <li class="main-nav__item"><a class="main-nav__link" href="index.html">Главная</a></li>
-      <li class="main-nav__item"><a class="main-nav__link main-nav__link_current" href="catalog.html">Каталог врачей</a></li>
+      <li class="main-nav__item"><a class="main-nav__link main-nav__link_current" aria-current="page" href="catalog.html">Каталог врачей</a></li>
       <li class="main-nav__item"><a class="main-nav__link" href="detail.html">Врач</a></li>
       <li class="main-nav__item"><a class="main-nav__link" href="collection.html">История посещений</a></li>
       <li class="main-nav__item"><a class="main-nav__link" href="checkout.html">Запись на приём</a></li>
@@ -20,43 +25,46 @@
   </nav>
 </header>
 <main class="page__main">
-  <section class="catalog page__block">
+  <section class="catalog">
     <h1 class="catalog__title">Каталог врачей</h1>
-    <section class="spec-section catalog__group">
-      <h2 class="spec-section__title">Терапевты</h2>
-      <article class="doctor-card spec-section__card">
-        <span class="doctor-card__badge doctor-card__badge_category">Высшая категория</span>
-        <h3 class="doctor-card__title">Иванов Иван Иванович</h3>
-        <p class="doctor-card__text">Терапевт. Стаж 15 лет. Проводит первичный осмотр, диагностику и назначение лечения при заболеваниях общего профиля.</p>
+    <article class="doctor-card catalog__card">
+      <span class="doctor-card__badge doctor-card__badge_category">Высшая категория</span>
+      <img class="doctor-card__image" src="images/talipov.jpg" alt="Фотография врача-терапевта Талипова Айдара Альфредовича">
+      <div class="doctor-card__body">
+        <h3 class="doctor-card__title">Талипов Айдар Альфредович</h3>
+        <p class="doctor-card__specialty">Терапевт</p>
+        <p class="doctor-card__text">Стаж 15 лет. Проводит первичный осмотр, диагностику и назначение лечения при заболеваниях общего профиля.</p>
         <p class="doctor-card__actions"><a class="doctor-card__link" href="detail.html">Подробнее о враче</a></p>
-      </article>
-    </section>
-    <section class="spec-section catalog__group">
-      <h2 class="spec-section__title">Кардиологи</h2>
-      <article class="doctor-card spec-section__card">
-        <span class="doctor-card__badge doctor-card__badge_academic">Кандидат мед. наук</span>
+      </div>
+    </article>
+    <article class="doctor-card catalog__card">
+      <span class="doctor-card__badge doctor-card__badge_academic">Кандидат мед. наук</span>
+      <img class="doctor-card__image" src="images/petrova.jpg" alt="Фотография врача-кардиолога Петровой Марии Сергеевны">
+      <div class="doctor-card__body">
         <h3 class="doctor-card__title">Петрова Мария Сергеевна</h3>
-        <p class="doctor-card__text">Кардиолог. Стаж 10 лет. Специалист по диагностике и профилактике заболеваний сердечно-сосудистой системы.</p>
+        <p class="doctor-card__specialty">Кардиолог</p>
+        <p class="doctor-card__text">Стаж 10 лет. Специалист по диагностике и профилактике заболеваний сердечно-сосудистой системы.</p>
         <p class="doctor-card__actions"><a class="doctor-card__link" href="detail.html">Подробнее о враче</a></p>
-      </article>
-    </section>
-    <section class="spec-section catalog__group">
-      <h2 class="spec-section__title">Неврологи</h2>
-      <article class="doctor-card spec-section__card">
-        <span class="doctor-card__badge doctor-card__badge_category">Высшая категория</span>
+      </div>
+    </article>
+    <article class="doctor-card catalog__card">
+      <span class="doctor-card__badge doctor-card__badge_category">Высшая категория</span>
+      <img class="doctor-card__image" src="images/sidorov.jpg" alt="Фотография врача-невролога Сидорова Алексея Владимировича">
+      <div class="doctor-card__body">
         <h3 class="doctor-card__title">Сидоров Алексей Владимирович</h3>
-        <p class="doctor-card__text">Невролог. Стаж 8 лет. Занимается диагностикой и лечением заболеваний нервной системы.</p>
+        <p class="doctor-card__specialty">Невролог</p>
+        <p class="doctor-card__text">Стаж 8 лет. Занимается диагностикой и лечением заболеваний нервной системы.</p>
         <p class="doctor-card__actions"><a class="doctor-card__link" href="detail.html">Подробнее о враче</a></p>
-      </article>
-    </section>
+      </div>
+    </article>
   </section>
-  <aside class="info-aside page__block">
-    <h2 class="info-aside__title">Как выбрать врача</h2>
-    <p class="info-aside__text">Если вы не знаете, к какому специалисту записаться, начните с врача-терапевта. Он проведёт первичный осмотр и при необходимости направит к профильному врачу.</p>
-  </aside>
 </main>
-<footer class="site-footer">
-  <address class="site-footer__contacts">Телефон: <a class="site-footer__link" href="tel:+79279662755">+7 (927) 966-27-55</a><br>Электронная почта: <a class="site-footer__link" href="mailto:adr254@medzapis.example">adr254@medzapis.example</a></address>
+<aside class="page__aside info-aside">
+  <h2 class="info-aside__title">Как выбрать врача</h2>
+  <p class="info-aside__text">Если вы не знаете, к какому специалисту записаться, начните с врача-терапевта. Он проведёт первичный осмотр и при необходимости направит к профильному врачу.</p>
+</aside>
+<footer class="page__footer site-footer">
+  <address class="site-footer__contacts">Телефон: <a class="site-footer__link" href="tel:+79279662755">+7 (927) 966-27-55</a><br>Электронная почта: <a class="site-footer__link" href="mailto:adr254@internet.ru">adr254@internet.ru</a></address>
   <p class="site-footer__note">© 2026 «МедЗапись». Учебный прототип.</p>
 </footer>
 </body>

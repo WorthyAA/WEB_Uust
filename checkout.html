@@ -7,22 +7,27 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="page">
-<header class="site-header">
-  <p class="site-header__brand">МедЗапись — платформа записи к врачам</p>
+<header class="page__header site-header">
+  <div class="site-header__identity">
+    <a class="site-header__logo" href="index.html" aria-label="На главную страницу МедЗапись">
+      <img src="images/logo.jpg" alt="" width="48" height="48">
+    </a>
+    <p class="site-header__brand">МедЗапись — платформа записи к врачам</p>
+  </div>
   <nav class="main-nav" aria-label="Основная навигация">
     <ul class="main-nav__list">
       <li class="main-nav__item"><a class="main-nav__link" href="index.html">Главная</a></li>
       <li class="main-nav__item"><a class="main-nav__link" href="catalog.html">Каталог врачей</a></li>
       <li class="main-nav__item"><a class="main-nav__link" href="detail.html">Врач</a></li>
       <li class="main-nav__item"><a class="main-nav__link" href="collection.html">История посещений</a></li>
-      <li class="main-nav__item"><a class="main-nav__link main-nav__link_current" href="checkout.html">Запись на приём</a></li>
+      <li class="main-nav__item"><a class="main-nav__link main-nav__link_current" aria-current="page" href="checkout.html">Запись на приём</a></li>
     </ul>
   </nav>
 </header>
 <main class="page__main">
-  <section class="booking page__block">
+  <section class="booking">
     <h1 class="booking__title">Подтверждение приёма</h1>
-    <article class="hint-card booking__hint">
+    <article class="hint-card">
       <h2 class="hint-card__title">Памятка по заполнению</h2>
       <p class="hint-card__text">Все обязательные поля должны быть заполнены. Номер полиса ОМС вводится в виде 16 цифр без пробелов, телефон — в формате +7 и 10 цифр без пробелов.</p>
     </article>
@@ -78,16 +83,16 @@
         </p>
       </fieldset>
       <p class="booking-form__actions">
-        <button class="booking-form__submit button button_primary" type="submit" name="confirm" value="yes">Подтвердить запись</button>
+        <button class="button button_primary" type="submit" name="confirm" value="yes">Подтвердить запись</button>
       </p>
     </form>
   </section>
-  <aside class="info-aside page__block">
-    <h2 class="info-aside__title">Что подготовить</h2>
-    <p class="info-aside__text">Перед приёмом подготовьте документ, удостоверяющий личность, и полис ОМС. Если приём повторный, возьмите предыдущие назначения.</p>
-  </aside>
 </main>
-<footer class="site-footer">
+<aside class="page__aside info-aside">
+  <h2 class="info-aside__title">Что подготовить</h2>
+  <p class="info-aside__text">Перед приёмом подготовьте документ, удостоверяющий личность, и полис ОМС. Если приём повторный, возьмите предыдущие назначения.</p>
+</aside>
+<footer class="page__footer site-footer">
   <address class="site-footer__contacts">Телефон: <a class="site-footer__link" href="tel:+79279662755">+7 (927) 966-27-55</a><br>Электронная почта: <a class="site-footer__link" href="mailto:adr254@medzapis.example">adr254@medzapis.example</a></address>
   <p class="site-footer__note">© 2026 «МедЗапись». Учебный прототип.</p>
 </footer>
