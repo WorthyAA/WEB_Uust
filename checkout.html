@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Подтверждение приёма — платформа записи к врачам «МедЗапись»</title>
-<link rel="stylesheet" href="css/style.css">
 </head>
 <body class="page">
 <header class="page__header site-header">
@@ -31,7 +30,7 @@
       <h2 class="hint-card__title">Памятка по заполнению</h2>
       <p class="hint-card__text">Все обязательные поля должны быть заполнены. Номер полиса ОМС вводится в виде 16 цифр без пробелов, телефон — в формате +7 и 10 цифр без пробелов.</p>
     </article>
-    <form class="booking-form" action="#" method="post">
+    <form class="booking-form" id="booking-form" action="#" method="post">
       <fieldset class="booking-form__group">
         <legend class="booking-form__legend">Данные пациента</legend>
         <p class="booking-form__field">
@@ -86,6 +85,7 @@
         <button class="button button_primary" type="submit" name="confirm" value="yes">Подтвердить запись</button>
       </p>
     </form>
+    <p class="status" id="booking-status" hidden></p>
   </section>
   <section class="medcard">
   <h2 class="medcard__title">Медицинская карта пациента</h2>
@@ -117,6 +117,6 @@
   <address class="site-footer__contacts">Телефон: <a class="site-footer__link" href="tel:+79279662755">+7 (927) 966-27-55</a><br>Электронная почта: <a class="site-footer__link" href="mailto:adr254@medzapis.example">adr254@medzapis.example</a></address>
   <p class="site-footer__note">© 2026 «МедЗапись». Учебный прототип.</p>
 </footer>
-<script src="js/main.js" defer></script>
+<script type="module" src="/src/main.js"></script>
 </body>
 </html>

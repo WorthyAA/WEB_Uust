@@ -1,0 +1,599 @@
+{
+  "doctors": [
+    {
+      "id": 1,
+      "fio": "Талипов Айдар Альфредович",
+      "specialization": "Терапевт",
+      "experience": 15,
+      "price": 2500,
+      "rating": 4.9,
+      "degree": false,
+      "hasOnline": true,
+      "services": [
+        "Первичная консультация",
+        "Расшифровка анализов"
+      ],
+      "branch": {
+        "name": "Центральный",
+        "address": "ул. Медицинская, 10"
+      },
+      "image": "images/talipov.jpg",
+      "schedule": [
+        {
+          "key": "mon",
+          "short": "Пн 14.12",
+          "title": "Понедельник, 14 декабря",
+          "slots": [
+            "09:00",
+            "10:30",
+            "12:00",
+            "14:00",
+            "15:30"
+          ]
+        },
+        {
+          "key": "tue",
+          "short": "Вт 15.12",
+          "title": "Вторник, 15 декабря",
+          "slots": [
+            "08:30",
+            "10:00",
+            "11:30",
+            "13:00",
+            "16:00"
+          ]
+        },
+        {
+          "key": "wed",
+          "short": "Ср 16.12",
+          "title": "Среда, 16 декабря",
+          "slots": [
+            "09:30",
+            "11:00",
+            "12:30",
+            "14:30",
+            "17:00"
+          ]
+        },
+        {
+          "key": "thu",
+          "short": "Чт 17.12",
+          "title": "Четверг, 17 декабря",
+          "slots": [
+            "08:00",
+            "09:00",
+            "10:00",
+            "15:00",
+            "16:30"
+          ]
+        },
+        {
+          "key": "fri",
+          "short": "Пт 18.12",
+          "title": "Пятница, 18 декабря",
+          "slots": [
+            "09:00",
+            "10:30",
+            "12:00",
+            "13:30",
+            "15:00"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "fio": "Петрова Мария Сергеевна",
+      "specialization": "Кардиолог",
+      "experience": 10,
+      "price": 3200,
+      "rating": 4.8,
+      "degree": true,
+      "hasOnline": true,
+      "services": [
+        "ЭКГ",
+        "ЭхоКГ"
+      ],
+      "branch": {
+        "name": "Центральный",
+        "address": "ул. Медицинская, 10"
+      },
+      "image": "images/petrova.jpg",
+      "schedule": [
+        {
+          "key": "mon",
+          "short": "Пн 14.12",
+          "title": "Понедельник, 14 декабря",
+          "slots": [
+            "09:00",
+            "11:00",
+            "14:00"
+          ]
+        },
+        {
+          "key": "tue",
+          "short": "Вт 15.12",
+          "title": "Вторник, 15 декабря",
+          "slots": [
+            "10:00",
+            "12:00",
+            "15:00"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "fio": "Сидоров Алексей Владимирович",
+      "specialization": "Невролог",
+      "experience": 8,
+      "price": 2900,
+      "rating": 4.7,
+      "degree": false,
+      "hasOnline": false,
+      "services": [
+        "Консультация",
+        "ЭЭГ"
+      ],
+      "branch": {
+        "name": "Северный",
+        "address": "пр. Здоровья, 25"
+      },
+      "image": "images/sidorov.jpg",
+      "schedule": [
+        {
+          "key": "mon",
+          "short": "Пн 14.12",
+          "title": "Понедельник, 14 декабря",
+          "slots": [
+            "09:00",
+            "13:00"
+          ]
+        },
+        {
+          "key": "wed",
+          "short": "Ср 16.12",
+          "title": "Среда, 16 декабря",
+          "slots": [
+            "10:00",
+            "15:00"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "fio": "Кузнецова Ольга Павловна",
+      "specialization": "Терапевт",
+      "experience": 12,
+      "price": 2400,
+      "rating": 4.6,
+      "degree": false,
+      "hasOnline": true,
+      "services": [
+        "Первичная консультация",
+        "Больничный лист"
+      ],
+      "branch": {
+        "name": "Северный",
+        "address": "пр. Здоровья, 25"
+      },
+      "image": "images/petrova.jpg",
+      "schedule": [
+        {
+          "key": "tue",
+          "short": "Вт 15.12",
+          "title": "Вторник, 15 декабря",
+          "slots": [
+            "09:00",
+            "12:00"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "fio": "Смирнов Дмитрий Игоревич",
+      "specialization": "Кардиолог",
+      "experience": 14,
+      "price": 3500,
+      "rating": 4.9,
+      "degree": true,
+      "hasOnline": false,
+      "services": [
+        "ЭКГ",
+        "Холтер-мониторинг"
+      ],
+      "branch": {
+        "name": "Южный",
+        "address": "ул. Лечебная, 3"
+      },
+      "image": "images/talipov.jpg",
+      "schedule": [
+        {
+          "key": "thu",
+          "short": "Чт 17.12",
+          "title": "Четверг, 17 декабря",
+          "slots": [
+            "09:00",
+            "14:00"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "fio": "Васильева Анна Сергеевна",
+      "specialization": "Невролог",
+      "experience": 9,
+      "price": 2800,
+      "rating": 4.5,
+      "degree": false,
+      "hasOnline": true,
+      "services": [
+        "Консультация",
+        "Нейромиография"
+      ],
+      "branch": {
+        "name": "Центральный",
+        "address": "ул. Медицинская, 10"
+      },
+      "image": "images/petrova.jpg",
+      "schedule": [
+        {
+          "key": "fri",
+          "short": "Пт 18.12",
+          "title": "Пятница, 18 декабря",
+          "slots": [
+            "10:00",
+            "13:00"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "fio": "Козлов Андрей Николаевич",
+      "specialization": "Терапевт",
+      "experience": 20,
+      "price": 2700,
+      "rating": 4.8,
+      "degree": true,
+      "hasOnline": false,
+      "services": [
+        "Первичная консультация",
+        "Диспансеризация"
+      ],
+      "branch": {
+        "name": "Южный",
+        "address": "ул. Лечебная, 3"
+      },
+      "image": "images/sidorov.jpg",
+      "schedule": [
+        {
+          "key": "mon",
+          "short": "Пн 14.12",
+          "title": "Понедельник, 14 декабря",
+          "slots": [
+            "08:00",
+            "11:00"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "fio": "Михайлова Елена Владимировна",
+      "specialization": "Офтальмолог",
+      "experience": 11,
+      "price": 3000,
+      "rating": 4.7,
+      "degree": false,
+      "hasOnline": true,
+      "services": [
+        "Проверка зрения",
+        "Подбор очков"
+      ],
+      "branch": {
+        "name": "Центральный",
+        "address": "ул. Медицинская, 10"
+      },
+      "image": "images/petrova.jpg",
+      "schedule": [
+        {
+          "key": "wed",
+          "short": "Ср 16.12",
+          "title": "Среда, 16 декабря",
+          "slots": [
+            "09:00",
+            "12:00"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "fio": "Новиков Павел Андреевич",
+      "specialization": "Кардиолог",
+      "experience": 7,
+      "price": 2600,
+      "rating": 4.4,
+      "degree": false,
+      "hasOnline": false,
+      "services": [
+        "ЭКГ",
+        "Консультация"
+      ],
+      "branch": {
+        "name": "Северный",
+        "address": "пр. Здоровья, 25"
+      },
+      "image": "images/talipov.jpg",
+      "schedule": [
+        {
+          "key": "thu",
+          "short": "Чт 17.12",
+          "title": "Четверг, 17 декабря",
+          "slots": [
+            "11:00",
+            "16:00"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "fio": "Фёдорова Ирина Максимовна",
+      "specialization": "Терапевт",
+      "experience": 13,
+      "price": 2300,
+      "rating": 4.6,
+      "degree": false,
+      "hasOnline": true,
+      "services": [
+        "Первичная консультация",
+        "Направление на анализы"
+      ],
+      "branch": {
+        "name": "Центральный",
+        "address": "ул. Медицинская, 10"
+      },
+      "image": "images/petrova.jpg",
+      "schedule": [
+        {
+          "key": "fri",
+          "short": "Пт 18.12",
+          "title": "Пятница, 18 декабря",
+          "slots": [
+            "09:00",
+            "14:00"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "fio": "Соколов Виктор Петрович",
+      "specialization": "Невролог",
+      "experience": 16,
+      "price": 3100,
+      "rating": 4.8,
+      "degree": true,
+      "hasOnline": false,
+      "services": [
+        "Консультация",
+        "Расшифровка МРТ"
+      ],
+      "branch": {
+        "name": "Южный",
+        "address": "ул. Лечебная, 3"
+      },
+      "image": "images/sidorov.jpg",
+      "schedule": [
+        {
+          "key": "tue",
+          "short": "Вт 15.12",
+          "title": "Вторник, 15 декабря",
+          "slots": [
+            "09:00",
+            "15:00"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "fio": "Егорова Дарья Алексеевна",
+      "specialization": "Офтальмолог",
+      "experience": 6,
+      "price": 2200,
+      "rating": 4.3,
+      "degree": false,
+      "hasOnline": true,
+      "services": [
+        "Проверка зрения",
+        "Подбор линз"
+      ],
+      "branch": {
+        "name": "Северный",
+        "address": "пр. Здоровья, 25"
+      },
+      "image": "images/petrova.jpg",
+      "schedule": [
+        {
+          "key": "mon",
+          "short": "Пн 14.12",
+          "title": "Понедельник, 14 декабря",
+          "slots": [
+            "10:00",
+            "16:00"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "fio": "Морозов Сергей Владимирович",
+      "specialization": "Терапевт",
+      "experience": 11,
+      "price": 2600,
+      "rating": 4.7,
+      "degree": false,
+      "hasOnline": false,
+      "services": [
+        "Первичная консультация",
+        "Вакцинация"
+      ],
+      "branch": {
+        "name": "Южный",
+        "address": "ул. Лечебная, 3"
+      },
+      "image": "images/talipov.jpg",
+      "schedule": [
+        {
+          "key": "wed",
+          "short": "Ср 16.12",
+          "title": "Среда, 16 декабря",
+          "slots": [
+            "08:00",
+            "13:00"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "fio": "Волкова Наталья Юрьевна",
+      "specialization": "Кардиолог",
+      "experience": 18,
+      "price": 3800,
+      "rating": 4.9,
+      "degree": true,
+      "hasOnline": true,
+      "services": [
+        "ЭхоКГ",
+        "Холтер-мониторинг"
+      ],
+      "branch": {
+        "name": "Центральный",
+        "address": "ул. Медицинская, 10"
+      },
+      "image": "images/petrova.jpg",
+      "schedule": [
+        {
+          "key": "thu",
+          "short": "Чт 17.12",
+          "title": "Четверг, 17 декабря",
+          "slots": [
+            "09:00",
+            "12:00"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "fio": "Зайцев Игорь Олегович",
+      "specialization": "Офтальмолог",
+      "experience": 9,
+      "price": 2500,
+      "rating": 4.5,
+      "degree": false,
+      "hasOnline": false,
+      "services": [
+        "Консультация",
+        "Проверка зрения"
+      ],
+      "branch": {
+        "name": "Северный",
+        "address": "пр. Здоровья, 25"
+      },
+      "image": "images/sidorov.jpg",
+      "schedule": [
+        {
+          "key": "fri",
+          "short": "Пт 18.12",
+          "title": "Пятница, 18 декабря",
+          "slots": [
+            "11:00",
+            "15:00"
+          ]
+        }
+      ]
+    }
+  ],
+  "appointments": [
+    {
+      "slotId": "mon-1530",
+      "doctorId": 1,
+      "day": "Понедельник, 14 декабря",
+      "time": "15:30",
+      "id": 1
+    },
+    {
+      "slotId": "tue-1300",
+      "doctorId": 1,
+      "day": "Вторник, 15 декабря",
+      "time": "13:00",
+      "id": 2
+    },
+    {
+      "slotId": "wed-1230",
+      "doctorId": 1,
+      "day": "Среда, 16 декабря",
+      "time": "12:30",
+      "id": 3
+    },
+    {
+      "slotId": "thu-1000",
+      "doctorId": 1,
+      "day": "Четверг, 17 декабря",
+      "time": "10:00",
+      "id": 4
+    },
+    {
+      "slotId": "mon-1030",
+      "doctorId": 1,
+      "day": "Понедельник, 14 декабря",
+      "time": "10:30",
+      "id": 5
+    },
+    {
+      "slotId": "mon-1200",
+      "doctorId": 1,
+      "day": "Понедельник, 14 декабря",
+      "time": "12:00",
+      "id": 6
+    },
+    {
+      "slotId": "mon-0900",
+      "doctorId": 1,
+      "day": "Понедельник, 14 декабря",
+      "time": "09:00",
+      "id": 7
+    },
+    {
+      "slotId": "form-1797660378286",
+      "fio": "Талипов Айдар Альфредович",
+      "branch": "north",
+      "date": "2026-12-25",
+      "time": "12:00",
+      "source": "form",
+      "id": 8
+    },
+    {
+      "slotId": "tue-1600",
+      "doctorId": 1,
+      "day": "Вторник, 15 декабря",
+      "time": "16:00",
+      "id": 9
+    },
+    {
+      "slotId": "mon-1400",
+      "doctorId": 1,
+      "day": "Понедельник, 14 декабря",
+      "time": "14:00",
+      "id": 10
+    }
+  ]
+}

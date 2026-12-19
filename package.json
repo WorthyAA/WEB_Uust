@@ -1,17 +1,17 @@
 {
-  "name": "medzapis-lab2",
+  "name": "medzapis-lab6",
+  "private": true,
   "version": "1.0.0",
+  "type": "module",
   "scripts": {
-    "build:css": "sass scss/style.scss css/style.css",
-    "watch:css": "sass --watch scss/style.scss:css/style.css"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "json-server --watch db.json --port 3000"
   },
   "devDependencies": {
-    "sass": "^1.108.2"
-  },
-  "description": "",
-  "main": "index.js",
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs"
+    "vite": "^5.4.0",
+    "sass": "^1.77.0",
+    "json-server": "^0.17.4"
+  }
 }
