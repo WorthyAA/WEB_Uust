@@ -119,7 +119,7 @@ function analyzeDoctors() {
   const experienced = doctorsData.filter((doctor) => doctor.experience > 10);
   const therapists = doctorsData.filter((doctor) => doctor.specialization === "Терапевт");
   const averagePrice = therapists.reduce((sum, doctor) => sum + doctor.price, 0) / therapists.length;
-  console.log("=== Аналитика по варианту 20 ===");
+  console.log("Аналитика");
   console.log("Врачи со стажем более 10 лет:", experienced.map((doctor) => doctor.fio));
   console.log("Количество врачей со стажем более 10 лет:", experienced.length);
   console.log(`Средняя стоимость приёма у специалистов направления "Терапевт": ${averagePrice} руб.`);
