@@ -87,6 +87,27 @@
       </p>
     </form>
   </section>
+  <section class="medcard">
+  <h2 class="medcard__title">Медицинская карта пациента</h2>
+  <form class="medcard__form" id="med-card-form" action="#" method="post">
+    <p class="medcard__field">
+      <label class="medcard__label" for="card-fio">ФИО пациента</label>
+      <input class="medcard__input" type="text" id="card-fio" name="fio" required minlength="5" maxlength="150" autocomplete="name">
+    </p>
+    <p class="medcard__field">
+      <label class="medcard__label" for="card-age">Возраст</label>
+      <input class="medcard__input" type="number" id="card-age" name="age" required min="0" max="120">
+    </p>
+    <p class="medcard__field">
+      <label class="medcard__label" for="card-allergies">Аллергии</label>
+      <textarea class="medcard__textarea" id="card-allergies" name="allergies" rows="3" maxlength="300" placeholder="Например: пенициллин, пыльца"></textarea>
+    </p>
+    <p class="medcard__actions">
+      <button class="button button_primary" type="submit">Зарегистрировать карту</button>
+    </p>
+  </form>
+  <ul class="medcard__list" id="cards-container"></ul>
+</section>
 </main>
 <aside class="page__aside info-aside">
   <h2 class="info-aside__title">Что подготовить</h2>

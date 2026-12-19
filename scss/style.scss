@@ -826,3 +826,103 @@ img {
     }
   }
 }
+.medcard {
+  display: grid;
+  gap: $space-l;
+
+  &__title {
+    @include section-title;
+    margin: 0;
+    font-size: 24px;
+  }
+
+  &__form {
+    display: grid;
+    gap: $space-m;
+    background-color: $color-surface;
+    border: 1px solid $color-border;
+    border-radius: $radius-m;
+    box-shadow: $shadow-card;
+    padding: $space-l;
+  }
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: $space-xs;
+  }
+
+  &__label {
+    font-weight: 500;
+  }
+
+  &__input,
+  &__textarea {
+    width: 100%;
+    padding: $space-s $space-m;
+    border: 1px solid $color-border;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+    color: $color-text;
+    background-color: $color-surface;
+    transition: border-color $transition-base;
+
+    &:hover {
+      border-color: $color-primary;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-primary;
+      outline-offset: 1px;
+    }
+  }
+
+  &__textarea {
+    resize: vertical;
+    min-height: 72px;
+  }
+
+  &__actions {
+    display: flex;
+    margin: 0;
+  }
+
+  &__list {
+    list-style: none;
+    display: grid;
+    gap: $space-s;
+  }
+
+  &__item {
+    display: grid;
+    gap: $space-xs;
+    background-color: $color-surface;
+    border: 1px solid $color-border;
+    border-left: 4px solid $color-primary;
+    border-radius: $radius-m;
+    padding: $space-m $space-l;
+  }
+
+  &__fio {
+    font-weight: 600;
+  }
+
+  &__text {
+    color: $color-muted;
+  }
+
+  &__empty {
+    color: $color-muted;
+  }
+}
+
+.slots-day {
+  &__slot {
+    cursor: pointer;
+  }
+
+  &__slot_taken {
+    cursor: not-allowed;
+  }
+}
