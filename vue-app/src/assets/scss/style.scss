@@ -103,3 +103,94 @@ img {
     }
   }
 }
+.page-status {
+  padding: $space-m $space-l;
+  border-radius: $radius-m;
+  background-color: $color-accent;
+  color: $color-text;
+
+  &_error {
+    background-color: #fdecea;
+    color: #b3261e;
+  }
+}
+
+.not-found {
+  display: grid;
+  justify-items: center;
+  gap: $space-m;
+  padding: $space-xl;
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-m;
+
+  &__title {
+    font-size: 28px;
+  }
+
+  &__text {
+    color: $color-muted;
+  }
+}
+
+.hero {
+  display: grid;
+  gap: $space-m;
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-m;
+  padding: $space-xl;
+
+  &__title {
+    font-size: 32px;
+  }
+
+  &__text {
+    color: $color-muted;
+  }
+
+  &__actions {
+    display: flex;
+  }
+}
+
+.home-popular {
+  display: grid;
+  gap: $space-m;
+
+  &__title {
+    font-size: 24px;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: $space-m;
+  }
+}
+
+.checkout {
+  display: grid;
+  gap: $space-l;
+
+  &__title {
+    font-size: 28px;
+  }
+}
+
+.appointments {
+  display: grid;
+  gap: $space-m;
+
+  &__title {
+    font-size: 24px;
+  }
+
+  &__total {
+    color: $color-muted;
+  }
+
+  &__actions {
+    display: flex;
+  }
+}

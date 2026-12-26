@@ -3,46 +3,44 @@ import BaseBadge from "./BaseBadge.vue";
 import TimeSlotList from "./TimeSlotList.vue";
 
 const props = defineProps({
-  doctorId: { type: Number, required: true },
-  fullName: { type: String, required: true },
-  specialty: { type: String, required: true },
-  experienceYears: { type: Number, required: true },
-  consultationPrice: { type: Number, default: 0 },
-  rating: { type: Number, default: 0 },
-  degree: { type: Boolean, default: false },
-  hasOnline: { type: Boolean, default: false },
-  imageUrl: { type: String, required: true },
-  availableSlots: { type: Array, default: () => [] }
+  doctor: { type: Object, required: true }
 });
 
 const emit = defineEmits(["select-slot"]);
 
 function onSelectSlot(time) {
   emit("select-slot", {
-    doctorId: props.doctorId,
-    fullName: props.fullName,
-    specialty: props.specialty,
+    doctorId: props.doctor.id,
+    fullName: props.doctor.fullName,
+    specialty: props.doctor.specialty,
     time,
-    price: props.consultationPrice
+    price: props.doctor.consultationPrice
   });
 }
 </script>
 
 <template>
-  <article class="doctor-card" :class="{ 'doctor-card_academic': degree }">
-    <BaseBadge :variant="degree ? 'academic' : 'category'">
-      {{ degree ? "Кандидат мед. наук" : "Высшая категория" }}
+  <article class="doctor-card" :class="{ 'doctor-card_academic': doctor.degree }">
+    <BaseBadge :variant="doctor.degree ? 'academic' : 'category'">
+      {{ doctor.degree ? "Кандидат мед. наук" : "Высшая категория" }}
     </BaseBadge>
-    <img class="doctor-card__image" :src="imageUrl" :alt="`Фотография врача ${fullName}`">
+    <RouterLink class="doctor-card__media" :to="{ name: 'detail', params: { id: doctor.id } }">
+      <img class="doctor-card__image" :src="doctor.imageUrl" :alt="`Фотография врача ${doctor.fullName}`">
+    </RouterLink>
     <div class="doctor-card__body">
-      <h3 class="doctor-card__title">{{ fullName }}</h3>
-      <p class="doctor-card__specialty">{{ specialty }}</p>
+      <h3 class="doctor-card__title">{{ doctor.fullName }}</h3>
+      <p class="doctor-card__specialty">{{ doctor.specialty }}</p>
       <p class="doctor-card__text">
-        Стаж {{ experienceYears }} лет. Приём {{ consultationPrice }} руб. Рейтинг {{ rating }}.
+        Стаж {{ doctor.experienceYears }} лет. Приём {{ doctor.consultationPrice }} руб. Рейтинг {{ doctor.rating }}.
       </p>
-      <p v-if="hasOnline" class="doctor-card__text">Есть онлайн-консультация.</p>
-      <TimeSlotList v-if="availableSlots.length > 0" :slots="availableSlots" @select="onSelectSlot" />
+      <p v-if="doctor.hasOnline" class="doctor-card__text">Есть онлайн-консультация.</p>
+      <TimeSlotList v-if="doctor.availableSlots.length > 0" :slots="doctor.availableSlots" @select="onSelectSlot" />
       <p v-else class="doctor-card__text">Свободных слотов сегодня нет.</p>
+      <p class="doctor-card__actions">
+        <RouterLink class="doctor-card__link" :to="{ name: 'detail', params: { id: doctor.id } }">
+          Подробнее о враче
+        </RouterLink>
+      </p>
     </div>
   </article>
 </template>
@@ -70,6 +68,16 @@ function onSelectSlot(time) {
 
   &_academic {
     border-left: 4px solid $color-badge-academic;
+  }
+
+  &__media {
+    display: block;
+    min-width: 0;
+
+    &:focus-visible {
+      outline: 2px solid $color-primary;
+      outline-offset: 2px;
+    }
   }
 
   &__image {
@@ -101,16 +109,32 @@ function onSelectSlot(time) {
     color: $color-muted;
   }
 
+  &__link {
+    color: $color-primary;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color $transition-base;
+
+    &:hover {
+      color: $color-primary-dark;
+      text-decoration: underline;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-primary;
+      outline-offset: 2px;
+    }
+  }
+
   @media (min-width: $bp-tablet) {
     flex-direction: row;
     align-items: center;
 
-    &__image {
+    .doctor-card__media {
       flex: 0 0 40%;
-      width: 40%;
     }
 
-    &__body {
+    .doctor-card__body {
       flex: 1 1 0;
     }
   }

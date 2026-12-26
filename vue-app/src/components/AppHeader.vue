@@ -1,29 +1,31 @@
 <script setup>
-defineProps({
-  appointmentsCount: {
-    type: Number,
-    default: 0
-  }
-});
+import { storeToRefs } from "pinia";
+import { useAppointmentStore } from "../stores/appointment.js";
 
-const emit = defineEmits(["toggle-appointments"]);
+const appointmentStore = useAppointmentStore();
+const { upcomingCount } = storeToRefs(appointmentStore);
 </script>
 
 <template>
   <header class="page__header site-header">
     <div class="site-header__identity">
-      <img class="site-header__logo" src="/images/logo.jpg" alt="" width="48" height="48">
+      <RouterLink class="site-header__logo-link" :to="{ name: 'home' }" aria-label="На главную страницу МедЗапись">
+        <img class="site-header__logo" src="/images/logo.jpg" alt="" width="48" height="48">
+      </RouterLink>
       <p class="site-header__brand">МедЗапись — платформа записи к врачам</p>
     </div>
     <nav class="main-nav" aria-label="Основная навигация">
       <ul class="main-nav__list">
         <li class="main-nav__item">
-          <a class="main-nav__link main-nav__link_current" aria-current="page" href="#">Каталог врачей</a>
+          <RouterLink class="main-nav__link" :to="{ name: 'catalog' }">Каталог врачей</RouterLink>
         </li>
         <li class="main-nav__item">
-          <button class="main-nav__link" type="button" @click="emit('toggle-appointments')">
-            Мои записи ({{ appointmentsCount }})
-          </button>
+          <RouterLink class="main-nav__link" :to="{ name: 'collection' }">
+            Мои записи ({{ upcomingCount }})
+          </RouterLink>
+        </li>
+        <li class="main-nav__item">
+          <RouterLink class="main-nav__link" :to="{ name: 'checkout' }">Подтверждение приёма</RouterLink>
         </li>
       </ul>
     </nav>
@@ -46,6 +48,16 @@ const emit = defineEmits(["toggle-appointments"]);
     display: flex;
     align-items: center;
     gap: $space-s;
+  }
+
+  &__logo-link {
+    display: flex;
+    border-radius: 50%;
+
+    &:focus-visible {
+      outline: 2px solid $color-primary;
+      outline-offset: 2px;
+    }
   }
 
   &__brand {
@@ -85,19 +97,12 @@ const emit = defineEmits(["toggle-appointments"]);
       outline: 2px solid $color-primary;
       outline-offset: 2px;
     }
-
-    &_current {
-      background-color: $color-accent;
-      color: $color-text;
-      font-weight: 600;
-    }
   }
-}
 
-button.main-nav__link {
-  background: transparent;
-  border: none;
-  font: inherit;
-  cursor: pointer;
+  &__link.router-link-exact-active {
+    background-color: $color-accent;
+    color: $color-text;
+    font-weight: 600;
+  }
 }
 </style>
