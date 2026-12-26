@@ -1,10 +1,9 @@
 <script setup>
-import { ref } from "vue";
 import BaseBadge from "./BaseBadge.vue";
-import BaseModal from "./BaseModal.vue";
 import TimeSlotList from "./TimeSlotList.vue";
 
 const props = defineProps({
+  doctorId: { type: Number, required: true },
   fullName: { type: String, required: true },
   specialty: { type: String, required: true },
   experienceYears: { type: Number, required: true },
@@ -16,16 +15,16 @@ const props = defineProps({
   availableSlots: { type: Array, default: () => [] }
 });
 
-const selectedSlot = ref("");
-const modalOpen = ref(false);
+const emit = defineEmits(["select-slot"]);
 
-function openModal(time) {
-  selectedSlot.value = time;
-  modalOpen.value = true;
-}
-
-function closeModal() {
-  modalOpen.value = false;
+function onSelectSlot(time) {
+  emit("select-slot", {
+    doctorId: props.doctorId,
+    fullName: props.fullName,
+    specialty: props.specialty,
+    time,
+    price: props.consultationPrice
+  });
 }
 </script>
 
@@ -42,19 +41,9 @@ function closeModal() {
         Стаж {{ experienceYears }} лет. Приём {{ consultationPrice }} руб. Рейтинг {{ rating }}.
       </p>
       <p v-if="hasOnline" class="doctor-card__text">Есть онлайн-консультация.</p>
-      <TimeSlotList :slots="availableSlots" @select="openModal" />
+      <TimeSlotList v-if="availableSlots.length > 0" :slots="availableSlots" @select="onSelectSlot" />
+      <p v-else class="doctor-card__text">Свободных слотов сегодня нет.</p>
     </div>
-    <BaseModal :open="modalOpen" @close="closeModal">
-      <template #header>Запись на приём</template>
-      <template #default>
-        <p class="doctor-card__text">
-          Врач: {{ fullName }}, {{ specialty }}. Выбранное время: {{ selectedSlot }}.
-        </p>
-      </template>
-      <template #footer>
-        <button class="button button_primary" type="button" @click="closeModal">Закрыть</button>
-      </template>
-    </BaseModal>
   </article>
 </template>
 

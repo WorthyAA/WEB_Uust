@@ -1,3 +1,14 @@
+<script setup>
+defineProps({
+  appointmentsCount: {
+    type: Number,
+    default: 0
+  }
+});
+
+const emit = defineEmits(["toggle-appointments"]);
+</script>
+
 <template>
   <header class="page__header site-header">
     <div class="site-header__identity">
@@ -6,9 +17,14 @@
     </div>
     <nav class="main-nav" aria-label="Основная навигация">
       <ul class="main-nav__list">
-        <li class="main-nav__item"><a class="main-nav__link main-nav__link_current" aria-current="page" href="#">Каталог врачей</a></li>
-        <li class="main-nav__item"><a class="main-nav__link" href="#">История посещений</a></li>
-        <li class="main-nav__item"><a class="main-nav__link" href="#">Запись на приём</a></li>
+        <li class="main-nav__item">
+          <a class="main-nav__link main-nav__link_current" aria-current="page" href="#">Каталог врачей</a>
+        </li>
+        <li class="main-nav__item">
+          <button class="main-nav__link" type="button" @click="emit('toggle-appointments')">
+            Мои записи ({{ appointmentsCount }})
+          </button>
+        </li>
       </ul>
     </nav>
   </header>
@@ -76,5 +92,12 @@
       font-weight: 600;
     }
   }
+}
+
+button.main-nav__link {
+  background: transparent;
+  border: none;
+  font: inherit;
+  cursor: pointer;
 }
 </style>
