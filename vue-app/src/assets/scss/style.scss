@@ -1,0 +1,105 @@
+@use "variables" as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+li,
+figure,
+table,
+fieldset,
+address,
+dl,
+dt,
+dd {
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.page {
+  display: grid;
+  grid-template-areas:
+    "header"
+    "main"
+    "footer";
+  grid-template-rows: auto 1fr auto;
+  gap: $space-l;
+  min-height: 100vh;
+  padding: $space-m;
+  font-family: $font-base;
+  font-size: 16px;
+  line-height: 1.6;
+  color: $color-text;
+  background-color: $color-bg;
+
+  &__header {
+    grid-area: header;
+  }
+
+  &__main {
+    grid-area: main;
+    min-width: 0;
+    display: grid;
+    gap: $space-l;
+    align-content: start;
+  }
+
+  &__footer {
+    grid-area: footer;
+  }
+
+  @media (min-width: $bp-tablet) {
+    padding: $space-l;
+  }
+
+  @media (min-width: $bp-desktop) {
+    max-width: $container-max;
+    margin: 0 auto;
+    gap: $space-xl;
+    padding: $space-xl $space-l;
+  }
+}
+
+.button {
+  display: inline-block;
+  padding: $space-s $space-xl;
+  border: none;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color $transition-base;
+
+  &:focus-visible {
+    outline: 2px solid $color-text;
+    outline-offset: 2px;
+  }
+
+  &_primary {
+    background-color: $color-primary;
+    color: $color-surface;
+
+    &:hover {
+      background-color: $color-primary-dark;
+    }
+  }
+}

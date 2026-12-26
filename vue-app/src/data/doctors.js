@@ -1,0 +1,19 @@
+const doctors = [
+  { id: 1, fullName: "Талипов Айдар Альфредович", specialty: "Терапевт", experienceYears: 15, consultationPrice: 2500, rating: 4.9, degree: false, hasOnline: true, imageUrl: "/images/talipov.jpg", availableSlots: ["09:00", "10:30", "12:00", "14:00", "15:30"] },
+  { id: 2, fullName: "Петрова Мария Сергеевна", specialty: "Кардиолог", experienceYears: 10, consultationPrice: 3200, rating: 4.8, degree: true, hasOnline: true, imageUrl: "/images/petrova.jpg", availableSlots: ["09:00", "11:00", "14:00"] },
+  { id: 3, fullName: "Сидоров Алексей Владимирович", specialty: "Невролог", experienceYears: 8, consultationPrice: 2900, rating: 4.7, degree: false, hasOnline: false, imageUrl: "/images/sidorov.jpg", availableSlots: ["10:00", "13:00", "16:00"] },
+  { id: 4, fullName: "Кузнецова Ольга Павловна", specialty: "Терапевт", experienceYears: 12, consultationPrice: 2400, rating: 4.6, degree: false, hasOnline: true, imageUrl: "/images/petrova.jpg", availableSlots: ["08:30", "12:00", "15:00"] },
+  { id: 5, fullName: "Смирнов Дмитрий Игоревич", specialty: "Кардиолог", experienceYears: 14, consultationPrice: 3500, rating: 4.9, degree: true, hasOnline: false, imageUrl: "/images/talipov.jpg", availableSlots: ["09:30", "11:30", "17:00"] },
+  { id: 6, fullName: "Васильева Анна Сергеевна", specialty: "Невролог", experienceYears: 9, consultationPrice: 2800, rating: 4.5, degree: false, hasOnline: true, imageUrl: "/images/petrova.jpg", availableSlots: ["10:00", "12:30", "14:30"] },
+  { id: 7, fullName: "Козлов Андрей Николаевич", specialty: "Терапевт", experienceYears: 20, consultationPrice: 2700, rating: 4.8, degree: true, hasOnline: false, imageUrl: "/images/sidorov.jpg", availableSlots: ["08:00", "11:00", "16:30"] },
+  { id: 8, fullName: "Михайлова Елена Владимировна", specialty: "Офтальмолог", experienceYears: 11, consultationPrice: 3000, rating: 4.7, degree: false, hasOnline: true, imageUrl: "/images/petrova.jpg", availableSlots: ["09:00", "10:00", "15:00"] },
+  { id: 9, fullName: "Новиков Павел Андреевич", specialty: "Кардиолог", experienceYears: 7, consultationPrice: 2600, rating: 4.4, degree: false, hasOnline: false, imageUrl: "/images/talipov.jpg", availableSlots: ["13:00", "14:00", "16:00"] },
+  { id: 10, fullName: "Фёдорова Ирина Максимовна", specialty: "Терапевт", experienceYears: 13, consultationPrice: 2300, rating: 4.6, degree: false, hasOnline: true, imageUrl: "/images/petrova.jpg", availableSlots: ["09:30", "11:30", "13:30"] },
+  { id: 11, fullName: "Соколов Виктор Петрович", specialty: "Невролог", experienceYears: 16, consultationPrice: 3100, rating: 4.8, degree: true, hasOnline: false, imageUrl: "/images/sidorov.jpg", availableSlots: ["10:30", "12:00", "17:00"] },
+  { id: 12, fullName: "Егорова Дарья Алексеевна", specialty: "Офтальмолог", experienceYears: 6, consultationPrice: 2200, rating: 4.3, degree: false, hasOnline: true, imageUrl: "/images/petrova.jpg", availableSlots: ["08:00", "09:00", "10:00"] },
+  { id: 13, fullName: "Морозов Сергей Владимирович", specialty: "Терапевт", experienceYears: 11, consultationPrice: 2600, rating: 4.7, degree: false, hasOnline: false, imageUrl: "/images/talipov.jpg", availableSlots: ["14:00", "15:30", "16:30"] },
+  { id: 14, fullName: "Волкова Наталья Юрьевна", specialty: "Кардиолог", experienceYears: 18, consultationPrice: 3800, rating: 4.9, degree: true, hasOnline: true, imageUrl: "/images/petrova.jpg", availableSlots: ["09:00", "12:30", "15:00"] },
+  { id: 15, fullName: "Зайцев Игорь Олегович", specialty: "Офтальмолог", experienceYears: 9, consultationPrice: 2500, rating: 4.5, degree: false, hasOnline: false, imageUrl: "/images/sidorov.jpg", availableSlots: ["11:00", "13:00", "16:00"] }
+];
+
+export default doctors;
